@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="Modules.Qasimha.Admin" source-language="en-US" target-language="ar-SA" datatype="plaintext">
+    <body>
+      <trans-unit id="591ef06839969bc47cbfd0ffa19189d9">
+        <source>"Register webhook" creates the endpoint for the selected environment and saves its secret. You can also paste a secret from the Merchant Portal below.</source>
+        <target>ينشئ زر "تسجيل الويب هوك" نقطة النهاية للبيئة المختارة ويحفظ سرّها. يمكنك أيضًا لصق سر من بوابة التاجر أدناه.</target>
+      </trans-unit>
+      <trans-unit id="3158a6cd53b0d3bb1ffda2a9063a614e">
+        <source>Accept Qasimha, pay in instalments, at checkout. The shopper completes the payment on the Qasimha hosted checkout and returns to your store.</source>
+        <target>اقبل الدفع بالتقسيط عبر قسّمها عند إتمام الطلب. يُكمل المتسوّق الدفع في صفحة قسّمها المستضافة ثم يعود إلى متجرك.</target>
+      </trans-unit>
+      <trans-unit id="855119996db9c499b96c37dd87bbbaf0">
+        <source>Adds info lines to Advanced Parameters &gt; Logs. Errors are always logged. Keys and customer data are never written.</source>
+        <target>يضيف أسطر معلومات إلى الإعدادات المتقدمة &gt; السجلات. تُسجَّل الأخطاء دائمًا. لا تُكتب المفاتيح ولا بيانات العملاء أبدًا.</target>
+      </trans-unit>
+      <trans-unit id="a6060a6c6533e293ff7f97b67d647e22">
+        <source>Cancelled because Qasimha sent %type% (event %event%).</source>
+        <target>أُلغي لأن قسّمها أرسلت %type% (الحدث %event%).</target>
+      </trans-unit>
+      <trans-unit id="1ff542af429241b2e0a41d33ce7d3216">
+        <source>Connected to Qasimha (%environment%, key %key%): %count% orders on the account.</source>
+        <target>تم الاتصال بقسّمها (%environment%، المفتاح %key%): %count% طلبًا في الحساب.</target>
+      </trans-unit>
+      <trans-unit id="593143a4aa6ee07e982c7045e9089232">
+        <source>Connection failed: %message% (code %code%).</source>
+        <target>فشل الاتصال: %message% (الرمز %code%).</target>
+      </trans-unit>
+      <trans-unit id="cd92e21218612817d52a8d71c32faf38">
+        <source>Debug log</source>
+        <target>سجل التصحيح</target>
+      </trans-unit>
+      <trans-unit id="9e0384bf207771ff46b4d599f15781c6">
+        <source>Enable Qasimha</source>
+        <target>تفعيل قسّمها</target>
+      </trans-unit>
+      <trans-unit id="afc394b81e5b8069b2467ab2702f26b6">
+        <source>Enable SSL: Qasimha accepts plain http return URLs on localhost only.</source>
+        <target>فعّل SSL: تقبل قسّمها روابط العودة عبر http غير المشفّر على localhost فقط.</target>
+      </trans-unit>
+      <trans-unit id="82728e44d63a6cfdbd5c9ca52ea57faa">
+        <source>Endpoint %id%.</source>
+        <target>نقطة النهاية %id%.</target>
+      </trans-unit>
+      <trans-unit id="7f878e2d8d522584aa88ba5c20d9a947">
+        <source>Enter a refund amount greater than zero.</source>
+        <target>أدخل مبلغ استرداد أكبر من صفر.</target>
+      </trans-unit>
+      <trans-unit id="0ba29c6a1afacf586b03a26162c72274">
+        <source>Environment</source>
+        <target>البيئة</target>
+      </trans-unit>
+      <trans-unit id="25ea31d88f5230d5b515cda0b0527d3c">
+        <source>Fulfilment reported to Qasimha (status %status%, request %request%).</source>
+        <target>تم إبلاغ قسّمها بالشحن (الحالة %status%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="0fc0efbb4f619911e33669059a42d519">
+        <source>Invalid security token. Reload the page and try again.</source>
+        <target>رمز الأمان غير صالح. أعد تحميل الصفحة وحاول مرة أخرى.</target>
+      </trans-unit>
+      <trans-unit id="366559c82dd0bbb06fd6d42463410bf7">
+        <source>Leave blank for no limit.</source>
+        <target>اتركه فارغًا لعدم وضع حد.</target>
+      </trans-unit>
+      <trans-unit id="abcac9aebb2505b3cf76c42e1bfbe8f7">
+        <source>Maximum order amount</source>
+        <target>الحد الأقصى لمبلغ الطلب</target>
+      </trans-unit>
+      <trans-unit id="b16854ceee6fb9499c2ad3aac40d539e">
+        <source>Minimum order amount</source>
+        <target>الحد الأدنى لمبلغ الطلب</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>لا</target>
+      </trans-unit>
+      <trans-unit id="9d5f5633fa25c85bf0f837ce541e1a92">
+        <source>No secret key is saved for %environment%.</source>
+        <target>لا يوجد مفتاح سري محفوظ لبيئة %environment%.</target>
+      </trans-unit>
+      <trans-unit id="35180a613a40d78f83ccb43bc1a7b842">
+        <source>No webhook secret is saved for %environment%. Use "Register webhook" or paste the secret from the Merchant Portal.</source>
+        <target>لا يوجد سر ويب هوك محفوظ لبيئة %environment%. استخدم "تسجيل الويب هوك" أو الصق السر من بوابة التاجر.</target>
+      </trans-unit>
+      <trans-unit id="29b9d0465ad29b14ed43c6650d7f6c0b">
+        <source>Payment confirmed by Qasimha via %via% (Qasimha order %id%, request %request%).</source>
+        <target>أكدت قسّمها الدفع عبر %via% (طلب قسّمها %id%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="756d97bb256b8580d4d71ee0c547804e">
+        <source>Production</source>
+        <target>بيئة الإنتاج</target>
+      </trans-unit>
+      <trans-unit id="73a3151061aa20de5d0a5ca16b9cc255">
+        <source>Production secret key</source>
+        <target>المفتاح السري لبيئة الإنتاج</target>
+      </trans-unit>
+      <trans-unit id="acb58933c369b13709ba572690e3c8c4">
+        <source>Production webhook secret</source>
+        <target>سر الويب هوك لبيئة الإنتاج</target>
+      </trans-unit>
+      <trans-unit id="30ca9973e71cc47268616e139765f5df">
+        <source>Publishable key</source>
+        <target>المفتاح القابل للنشر</target>
+      </trans-unit>
+      <trans-unit id="0fe49b544f47d75537eb4f58b3087648">
+        <source>Qasimha already holds reference %reference% (request %request%).</source>
+        <target>المرجع %reference% مستخدم مسبقًا لدى قسّمها (الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="d8480c45206d4a9314ca69526e8a6e20">
+        <source>Qasimha answered without a payment URL (Qasimha order %id%).</source>
+        <target>أجابت قسّمها بدون رابط دفع (طلب قسّمها %id%).</target>
+      </trans-unit>
+      <trans-unit id="2ccb129a74ca95aefc2566452879050c">
+        <source>Qasimha cancellation failed: %message% (code %code%, request %request%).</source>
+        <target>فشل إلغاء الطلب لدى قسّمها: %message% (الرمز %code%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="e6d97b77bdb328f6535eae53c373d019">
+        <source>Qasimha checkout session created (Qasimha order %id%, reference %reference%, request %request%).</source>
+        <target>أُنشئت جلسة الدفع في قسّمها (طلب قسّمها %id%، المرجع %reference%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="715cbcade284b2741bdf397f3308388c">
+        <source>Qasimha could not create the checkout session (code %code%, request %request%).</source>
+        <target>تعذّر على قسّمها إنشاء جلسة الدفع (الرمز %code%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="767fba4cf0743b5c9836c44cafe09e66">
+        <source>Qasimha declined the order (Qasimha order %id%, event %event%).</source>
+        <target>رفضت قسّمها الطلب (طلب قسّمها %id%، الحدث %event%).</target>
+      </trans-unit>
+      <trans-unit id="c33b24048171fc92706959a85a18ce78">
+        <source>Qasimha declined the order (Qasimha order %id%, reference %reference%, request %request%).</source>
+        <target>رفضت قسّمها الطلب (طلب قسّمها %id%، المرجع %reference%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="44378aa376fccdfe7b1aa21ddb939698">
+        <source>Qasimha declined the order (Qasimha order %id%, request %request%).</source>
+        <target>رفضت قسّمها الطلب (طلب قسّمها %id%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="8fd51b100c8f537e3c352de069471e62">
+        <source>Qasimha did not accept the refund of %amount%: %message%. The credit slip exists in PrestaShop only.</source>
+        <target>لم تقبل قسّمها استرداد %amount%: %message%. قسيمة الائتمان موجودة في بريستاشوب فقط.</target>
+      </trans-unit>
+      <trans-unit id="98bb6f0d9e671a274a7faf4337ea0405">
+        <source>Qasimha fulfilment failed: %message% (code %code%, request %request%).</source>
+        <target>فشل إبلاغ قسّمها بالشحن: %message% (الرمز %code%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="5cb982261d8ac62f676f5e1fe57b3194">
+        <source>Qasimha order</source>
+        <target>طلب قسّمها</target>
+      </trans-unit>
+      <trans-unit id="687e7600917147903caa9714e869a520">
+        <source>Qasimha order %id% is fully refunded (event %event%).</source>
+        <target>طلب قسّمها %id% مُسترد بالكامل (الحدث %event%).</target>
+      </trans-unit>
+      <trans-unit id="c4c91ce7c93b29df30d598c90f396894">
+        <source>Qasimha order cancelled (status %status%, request %request%).</source>
+        <target>أُلغي طلب قسّمها (الحالة %status%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="1d3c5210ed819443148a8c0bf49a094c">
+        <source>Qasimha refused a refund of %amount%: %message% (code %code%, request %request%).</source>
+        <target>رفضت قسّمها استرداد %amount%: %message% (الرمز %code%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="d1398a018e86c6c625ae367c274bc61d">
+        <source>Qasimha refused the order before sending: %fields%.</source>
+        <target>رُفض الطلب قبل إرساله إلى قسّمها: %fields%.</target>
+      </trans-unit>
+      <trans-unit id="eb133289997530592c0c4a9c2a0c4874">
+        <source>Qasimha reported a refund of %amount% on Qasimha order %id% (event %event%). Record a matching credit slip here if it was issued from the Merchant Portal.</source>
+        <target>أبلغت قسّمها عن استرداد بقيمة %amount% على طلب قسّمها %id% (الحدث %event%). سجّل قسيمة ائتمان مطابقة هنا إذا صدر الاسترداد من بوابة التاجر.</target>
+      </trans-unit>
+      <trans-unit id="4e5a0ce030a1199413c5dfa10f43686b">
+        <source>Qasimha settings</source>
+        <target>إعدادات قسّمها</target>
+      </trans-unit>
+      <trans-unit id="5f64ab58d6b208dbcf874f19009b7955">
+        <source>Qasimha — pay in instalments</source>
+        <target>قسّمها — الدفع بالتقسيط</target>
+      </trans-unit>
+      <trans-unit id="6567f2084d3f31dfb848f74b7dc4c64d">
+        <source>Reference sent</source>
+        <target>المرجع المُرسل</target>
+      </trans-unit>
+      <trans-unit id="b1c56789d022f42ab74f9bebe16bea57">
+        <source>Refund of %amount% sent to Qasimha (refunded so far %refunded%, status %status%, request %request%).</source>
+        <target>أُرسل استرداد بقيمة %amount% إلى قسّمها (المسترد حتى الآن %refunded%، الحالة %status%، الطلب %request%).</target>
+      </trans-unit>
+      <trans-unit id="49946be46e6880fc539a4b63af3adbb8">
+        <source>Register webhook</source>
+        <target>تسجيل الويب هوك</target>
+      </trans-unit>
+      <trans-unit id="2652eec977dcb2a5aea85f5bec235b05">
+        <source>Sandbox</source>
+        <target>بيئة الاختبار</target>
+      </trans-unit>
+      <trans-unit id="326bb38fb752e24e474e35438ad421dd">
+        <source>Sandbox secret key</source>
+        <target>المفتاح السري لبيئة الاختبار</target>
+      </trans-unit>
+      <trans-unit id="ae0133daea9e8fb56fc9a8e9b2cd04ee">
+        <source>Sandbox uses sk_test_ and pk_test_ keys; production uses sk_live_ and pk_live_ keys.</source>
+        <target>تستخدم بيئة الاختبار مفاتيح sk_test_ وpk_test_؛ وتستخدم بيئة الإنتاج مفاتيح sk_live_ وpk_live_.</target>
+      </trans-unit>
+      <trans-unit id="f25486d848549350b206e2964addf102">
+        <source>Sandbox webhook secret</source>
+        <target>سر الويب هوك لبيئة الاختبار</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>حفظ</target>
+      </trans-unit>
+      <trans-unit id="8474cc905764979a8043fe284777a9b6">
+        <source>Saved: %masked%. Leave blank to keep it.</source>
+        <target>محفوظ: %masked%. اتركه فارغًا للإبقاء عليه.</target>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>تم حفظ الإعدادات.</target>
+      </trans-unit>
+      <trans-unit id="7ce326c6a3c7d72c03c91542a3c24861">
+        <source>Show the instalment widget on product pages</source>
+        <target>عرض أداة التقسيط في صفحات المنتجات</target>
+      </trans-unit>
+      <trans-unit id="8050284cf8b774300a179ff58dd7fe9c">
+        <source>Show the instalment widget on the cart page</source>
+        <target>عرض أداة التقسيط في صفحة السلة</target>
+      </trans-unit>
+      <trans-unit id="7e08ee2a104c0da00caa6fcbd84a425a">
+        <source>Starts with %prefix%.</source>
+        <target>يبدأ بـ %prefix%.</target>
+      </trans-unit>
+      <trans-unit id="ec53a8c4f07baed5d8825072c89799be">
+        <source>Status</source>
+        <target>الحالة</target>
+      </trans-unit>
+      <trans-unit id="39838db537c95bc8df810c5601601d5b">
+        <source>Test connection</source>
+        <target>اختبار الاتصال</target>
+      </trans-unit>
+      <trans-unit id="dcfe1c357f4471afba0397aded63a72b">
+        <source>The Qasimha checkout ended without payment (status %status%).</source>
+        <target>انتهت جلسة دفع قسّمها دون دفع (الحالة %status%).</target>
+      </trans-unit>
+      <trans-unit id="9f318b48a6a71de60ef3166caebadd9d">
+        <source>The minimum amount must not exceed the maximum amount.</source>
+        <target>يجب ألا يتجاوز الحد الأدنى الحد الأقصى.</target>
+      </trans-unit>
+      <trans-unit id="3000f8734ce4c55b7ad6f7f9b0f85519">
+        <source>The minimum and maximum amounts must be positive numbers.</source>
+        <target>يجب أن يكون الحد الأدنى والحد الأقصى للمبلغ أرقامًا موجبة.</target>
+      </trans-unit>
+      <trans-unit id="ca715e3abe47e6c2ffd6c21554f2e524">
+        <source>The module is enabled but no %environment% secret key is saved, so the payment method is hidden.</source>
+        <target>الوحدة مفعّلة لكن لا يوجد مفتاح سري محفوظ لبيئة %environment%، لذا طريقة الدفع مخفية.</target>
+      </trans-unit>
+      <trans-unit id="9eb191a785830233755cafd20d9a47d5">
+        <source>The publishable key belongs to the other environment; the widget will not render.</source>
+        <target>المفتاح القابل للنشر يخص البيئة الأخرى؛ لن تظهر الأداة.</target>
+      </trans-unit>
+      <trans-unit id="863ea626c3f385f1adc5cedd091e1e91">
+        <source>The publishable key must start with pk_test_ or pk_live_.</source>
+        <target>يجب أن يبدأ المفتاح القابل للنشر بـ pk_test_ أو pk_live_.</target>
+      </trans-unit>
+      <trans-unit id="d1a046a8b543c39bd225aa18285a5581">
+        <source>The saved %environment% secret key can no longer be decrypted (the shop cookie key changed). Paste it again.</source>
+        <target>لم يعد بالإمكان فك تشفير المفتاح السري المحفوظ لبيئة %environment% (تغيّر مفتاح ملفات تعريف الارتباط للمتجر). الصقه مرة أخرى.</target>
+      </trans-unit>
+      <trans-unit id="d82b747314169f6286beb750996df210">
+        <source>The secret key must start with %prefix% and contain letters and digits only.</source>
+        <target>يجب أن يبدأ المفتاح السري بـ %prefix% وأن يحتوي على أحرف وأرقام فقط.</target>
+      </trans-unit>
+      <trans-unit id="8de0377603a415efd94827170436c23c">
+        <source>The shop currency must be the Saudi riyal for this payment method to be offered.</source>
+        <target>يجب أن تكون عملة المتجر الريال السعودي لعرض طريقة الدفع هذه.</target>
+      </trans-unit>
+      <trans-unit id="d771bc35c97fe1c09f4979ea4ffc7bc5">
+        <source>The shopper left the Qasimha checkout without paying.</source>
+        <target>غادر المتسوّق صفحة دفع قسّمها دون إتمام الدفع.</target>
+      </trans-unit>
+      <trans-unit id="19f771bf9229b324d4870602c8b91dce">
+        <source>The shopper returned from Qasimha but the payment is not confirmed (status %status%).</source>
+        <target>عاد المتسوّق من قسّمها لكن الدفع غير مؤكد (الحالة %status%).</target>
+      </trans-unit>
+      <trans-unit id="a8f80593a89e4d8687d6db8f0dff09e7">
+        <source>The vendor directory is missing. Install the release zip, or run "composer install --no-dev" in the module directory.</source>
+        <target>مجلد vendor مفقود. ثبّت الملف المضغوط للإصدار، أو نفّذ "composer install --no-dev" داخل مجلد الوحدة.</target>
+      </trans-unit>
+      <trans-unit id="73e647849474fd666fac95df030d0fee">
+        <source>The webhook secret must start with whsec_.</source>
+        <target>يجب أن يبدأ سر الويب هوك بـ whsec_.</target>
+      </trans-unit>
+      <trans-unit id="d564a5a6689d3009bc6d4c964b853358">
+        <source>This API key cannot manage webhooks. Ask for the webhooks:manage scope, or paste the secret from the Merchant Portal.</source>
+        <target>لا يمكن لمفتاح API هذا إدارة الويب هوك. اطلب صلاحية webhooks:manage، أو الصق السر من بوابة التاجر.</target>
+      </trans-unit>
+      <trans-unit id="c555030cb38281911d01dc6d3564f9e6">
+        <source>This order has no Qasimha payment to refund.</source>
+        <target>لا توجد دفعة قسّمها على هذا الطلب لاستردادها.</target>
+      </trans-unit>
+      <trans-unit id="c6cb50ab170f4aabcdad4659866fee55">
+        <source>Uninstall the Qasimha module? Orders and their Qasimha references stay in the database.</source>
+        <target>هل تريد إلغاء تثبيت وحدة قسّمها؟ ستبقى الطلبات ومراجع قسّمها في قاعدة البيانات.</target>
+      </trans-unit>
+      <trans-unit id="f0981f7b859629baf540f545138b6d5c">
+        <source>Used only by the on-site widget. Must belong to the selected environment.</source>
+        <target>يُستخدم فقط بواسطة أداة الموقع. يجب أن يخص البيئة المختارة.</target>
+      </trans-unit>
+      <trans-unit id="0b8764d3dc1a8f0ba45f7ab682e65766">
+        <source>Webhook URL</source>
+        <target>رابط الويب هوك</target>
+      </trans-unit>
+      <trans-unit id="fe409b833ced0d055307c3734ca976db">
+        <source>Webhook registered for %environment% (endpoint %id%, secret %hint%). Deliveries go to %url%.</source>
+        <target>تم تسجيل الويب هوك لبيئة %environment% (نقطة النهاية %id%، السر %hint%). تُرسل الإشعارات إلى %url%.</target>
+      </trans-unit>
+      <trans-unit id="7e7a1b686773e1de6598837bd58caa2d">
+        <source>Webhook registration failed: %message% (code %code%).</source>
+        <target>فشل تسجيل الويب هوك: %message% (الرمز %code%).</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>نعم</target>
+      </trans-unit>
+      <trans-unit id="6de89214d2b9ea6faa885f89ec23f4dd">
+        <source>fulfilment reported</source>
+        <target>تم الإبلاغ بالشحن</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

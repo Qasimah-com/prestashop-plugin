@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ruleset name="qasimha-prestashop">
+    <description>PSR-12 for the framework-independent classes, the platform adapters and the front controllers.</description>
+
+    <file>src</file>
+    <file>controllers/front</file>
+    <file>tests</file>
+
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/index.php</exclude-pattern>
+
+    <arg name="extensions" value="php"/>
+    <arg name="colors"/>
+    <arg value="sp"/>
+
+    <rule ref="PSR12"/>
+
+    <!-- PrestaShop loads front controllers by file and requires a global class plus the _PS_VERSION_ guard. -->
+    <rule ref="PSR1.Classes.ClassDeclaration.MissingNamespace">
+        <exclude-pattern>*/controllers/front/*</exclude-pattern>
+    </rule>
+    <rule ref="PSR1.Files.SideEffects">
+        <exclude-pattern>*/controllers/front/*</exclude-pattern>
+    </rule>
+
+    <!-- Test fixtures (baskets, signed vectors, URLs) are long by nature. -->
+    <rule ref="Generic.Files.LineLength">
+        <exclude-pattern>*/tests/*</exclude-pattern>
+    </rule>
+</ruleset>

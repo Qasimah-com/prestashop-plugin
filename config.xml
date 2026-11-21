@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>qasimha</name>
+    <displayName><![CDATA[Qasimha — pay in instalments]]></displayName>
+    <version><![CDATA[0.1.0]]></version>
+    <description><![CDATA[Accept Qasimha, pay in instalments, at checkout. The shopper is redirected to the Qasimha hosted checkout and returned to the store once the order is confirmed.]]></description>
+    <author><![CDATA[Qasimha]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+    <confirmUninstall><![CDATA[Uninstall the Qasimha module? Orders and their Qasimha references stay in the database.]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries>sa</limited_countries>
+</module>

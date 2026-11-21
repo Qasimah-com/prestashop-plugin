@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="Modules.Qasimha.Shop" source-language="en-US" target-language="ar-SA" datatype="plaintext">
+    <body>
+      <trans-unit id="ebe329457cc5fe52dac0cab7b5f9d13a">
+        <source>Back to the shop</source>
+        <target>العودة إلى المتجر</target>
+      </trans-unit>
+      <trans-unit id="d49d1309ca5af9d78667c81290b89011">
+        <source>Invalid security token. Please try again.</source>
+        <target>رمز الأمان غير صالح. يرجى المحاولة مرة أخرى.</target>
+      </trans-unit>
+      <trans-unit id="b913dabf84a2fbeb711e6873210228b7">
+        <source>Order reference:</source>
+        <target>مرجع الطلب:</target>
+      </trans-unit>
+      <trans-unit id="7a6f3f300f76f48d0fc4cf1e73c3e908">
+        <source>Pay in instalments with Qasimha</source>
+        <target>ادفع بالتقسيط عبر قسّمها</target>
+      </trans-unit>
+      <trans-unit id="f8fdac7d16330c74036ef848d4353376">
+        <source>Payment not completed</source>
+        <target>لم يكتمل الدفع</target>
+      </trans-unit>
+      <trans-unit id="4730380948cab90144dd28f454d1614d">
+        <source>Payment with Qasimha was not approved due to financial ineligibility. Please choose another payment method.</source>
+        <target>لم تتم الموافقة على الدفع عبر قسّمها لعدم استيفاء شروط الأهلية المالية. يرجى اختيار طريقة دفع أخرى.</target>
+      </trans-unit>
+      <trans-unit id="dc626379df41cf8ed3a83eb29c66c7dc">
+        <source>Qasimha order:</source>
+        <target>طلب قسّمها:</target>
+      </trans-unit>
+      <trans-unit id="ec5d0d6a550e1673bb3a2a11fb014d2e">
+        <source>Return to Qasimha</source>
+        <target>العودة إلى قسّمها</target>
+      </trans-unit>
+      <trans-unit id="37fe0f3b601fcd0588a567723ba29def">
+        <source>Split your purchase into monthly instalments. You will be taken to Qasimha to confirm your identity and complete the payment, then returned to the store.</source>
+        <target>قسّم مشترياتك إلى أقساط شهرية. سيتم نقلك إلى قسّمها لتأكيد هويتك وإتمام الدفع، ثم العودة إلى المتجر.</target>
+      </trans-unit>
+      <trans-unit id="9d272f64940e3dc2b8190649954ddf96">
+        <source>This payment method is not available for your order.</source>
+        <target>طريقة الدفع هذه غير متاحة لطلبك.</target>
+      </trans-unit>
+      <trans-unit id="4b3bb7a11024bdb657672db4c1dd4c82">
+        <source>You cancelled the Qasimha payment. Your cart has been kept.</source>
+        <target>لقد ألغيت الدفع عبر قسّمها. تم الاحتفاظ بسلة مشترياتك.</target>
+      </trans-unit>
+      <trans-unit id="f51afe09f192986e39442a4e6e30fa79">
+        <source>Your Qasimha payment is being confirmed. You will receive a confirmation as soon as it is complete.</source>
+        <target>يجري تأكيد دفعتك عبر قسّمها. ستصلك رسالة تأكيد فور اكتمالها.</target>
+      </trans-unit>
+      <trans-unit id="2c880c940ef324f8ca1e6e760ac1723b">
+        <source>Your Qasimha payment is confirmed. Your instalment schedule is in the Qasimha app.</source>
+        <target>تم تأكيد دفعتك عبر قسّمها. جدول أقساطك متاح في تطبيق قسّمها.</target>
+      </trans-unit>
+      <trans-unit id="08ae8de62badc23e04e904132e77f88b">
+        <source>Your Qasimha payment was not completed. Please try again or choose another payment method.</source>
+        <target>لم يكتمل الدفع عبر قسّمها. يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

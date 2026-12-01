@@ -4,7 +4,7 @@ New to Qasimha? Start with [Getting started](../../docs/getting-started.md). [In
 compares every package, and [Configuration](../../docs/configuration.md) explains keys and environments.
 
 Accept Qasimha — pay in instalments — on a PrestaShop 8 store. The module uses the Qasimha PHP SDK
-(`qasimha/php-sdk`) for every API call, stores the merchant's secret keys encrypted in the
+(`qasimha/sdk`) for every API call, stores the merchant's secret keys encrypted in the
 `configuration` table, and does nothing in the shopper's browser except load the bundled
 instalment widget with the publishable key.
 

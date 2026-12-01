@@ -9,7 +9,7 @@ in `../../SECURITY.md`.
 | Requirement | How it is met |
 |---|---|
 | `index.php` in every directory | Every shipped directory carries the standard redirecting `index.php`; the release build (README, "Install") also drops one into every `vendor/` directory (verified: no directory in the zip lacks one). |
-| License header on every PHP file, AFL-3.0 | Every `.php` and `.tpl` file starts with the Qasimha AFL-3.0 notice; `LICENSE` is the AFL-3.0 text; `composer.json` says `AFL-3.0`; README explains the choice. The bundled SDK (`vendor/qasimha/php-sdk`) is MIT, which is compatible. |
+| License header on every PHP file, AFL-3.0 | Every `.php` and `.tpl` file starts with the Qasimha AFL-3.0 notice; `LICENSE` is the AFL-3.0 text; `composer.json` says `AFL-3.0`; README explains the choice. The bundled SDK (`vendor/qasimha/sdk`) is MIT, which is compatible. |
 | `config.xml`, `logo.png`, `qasimha.php` with `Qasimha extends PaymentModule` | Present; `ps_versions_compliancy` 8.0.0 → current; `need_instance` 0; `is_configurable` 1; `limited_countries` sa. |
 | `if (!defined('_PS_VERSION_')) { exit; }` | On `qasimha.php` and every front controller. This and the standard `index.php` boilerplate are the only `exit` calls; the rest of the module redirects with `Tools::redirect()`/`redirectWithNotifications()` and answers the webhook through `ajaxRender()`. |
 | No `die`/`exit`, no `echo` | See above. The webhook answer goes through `Controller::ajaxRender()`; templates render through `$this->fetch()` / `setTemplate()`. |
@@ -65,7 +65,7 @@ in `../../SECURITY.md`.
 | PHPCS (`composer cs`, PSR-12 on `src`, `controllers/front`, `tests`) | 46 files, 0 errors, 0 warnings |
 | `php -l` on every PHP file | 57 files, no syntax errors |
 | php-cs-fixer, PrestaShop config, dry run | 20 of 36 files, style rules only (see above) |
-| Release zip (README, "Install") | `qasimha.zip` with the module folder at the top level, production `vendor/` only (`psr/*`, `qasimha/php-sdk`), `index.php` in every directory |
+| Release zip (README, "Install") | `qasimha.zip` with the module folder at the top level, production `vendor/` only (`psr/*`, `qasimha/sdk`), `index.php` in every directory |
 | Hostnames and amounts | No hostname other than the two API hosts; no currency code or word next to an amount |
 
 ## Pending

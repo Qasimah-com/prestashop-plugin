@@ -166,12 +166,13 @@ final class ReturnFlow
     /** @param array<string, string> $parameters */
     private function trans(string $id, array $parameters = []): string
     {
-        return $this->module->trans($id, $parameters, Services::DOMAIN_ADMIN);
+        return Services::translate($this->module, $id, $parameters, Services::DOMAIN_ADMIN);
     }
 
     public function declined(): string
     {
-        return $this->module->trans(
+        return Services::translate(
+            $this->module,
             // phpcs:ignore Generic.Files.LineLength
             'Payment with Qasimha was not approved due to financial ineligibility. Please choose another payment method.',
             [],
@@ -181,7 +182,8 @@ final class ReturnFlow
 
     public function notCompleted(): string
     {
-        return $this->module->trans(
+        return Services::translate(
+            $this->module,
             'Your Qasimha payment was not completed. Please try again or choose another payment method.',
             [],
             Services::DOMAIN_SHOP
@@ -190,7 +192,8 @@ final class ReturnFlow
 
     public function cancelled(): string
     {
-        return $this->module->trans(
+        return Services::translate(
+            $this->module,
             'You cancelled the Qasimha payment. Your cart has been kept.',
             [],
             Services::DOMAIN_SHOP

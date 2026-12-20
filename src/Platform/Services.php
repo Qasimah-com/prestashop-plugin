@@ -100,9 +100,21 @@ final class Services
         $module = $this->module;
 
         return new Texts(
-            static fn (string $id, array $parameters): string => $module->trans($id, $parameters, self::DOMAIN_ADMIN),
+            static fn (string $id, array $parameters): string
+                => self::translate($module, $id, $parameters, self::DOMAIN_ADMIN),
             fn (float $amount): string => $this->formatPrice($amount)
         );
+    }
+
+    /**
+     * Module::trans() is protected, so the module's helpers translate through the public translator,
+     * with the same escaping Module::trans() applies.
+     *
+     * @param array<string, string> $parameters
+     */
+    public static function translate(Module $module, string $id, array $parameters, string $domain): string
+    {
+        return htmlspecialchars($module->getTranslator()->trans($id, $parameters, $domain), ENT_NOQUOTES);
     }
 
     public function formatPrice(float $amount): string

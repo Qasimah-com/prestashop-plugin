@@ -505,6 +505,6 @@ final class AdminForm
     /** @param array<string, string> $parameters */
     private function trans(string $id, array $parameters = []): string
     {
-        return $this->module->trans($id, $parameters, Services::DOMAIN_ADMIN);
+        return Services::translate($this->module, $id, $parameters, Services::DOMAIN_ADMIN);
     }
 }

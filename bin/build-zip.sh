@@ -1,10 +1,20 @@
 #!/usr/bin/env sh
 # Builds build/qasimha-<version>.zip, the module PrestaShop's "Upload a module" accepts, with the SDK in vendor/.
-# Runs Composer in Docker when it is not installed. Run from anywhere inside a full repository checkout.
+# Runs Composer in Docker when it is not installed. Run from anywhere.
 set -eu
 
 MODULE_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-REPO_DIR="$(cd "$MODULE_DIR/../.." && pwd)"
+# The PHP SDK bundled in the zip: QASIMHA_PHP_SDK_DIR, sdks/php of a full checkout, or a php-sdk clone next to this repository.
+SDK_DIR="${QASIMHA_PHP_SDK_DIR:-}"
+if [ -z "$SDK_DIR" ]; then
+    for d in "$MODULE_DIR/../../sdks/php" "$MODULE_DIR/../sparkhorizon.qasimha.php-sdk" "$MODULE_DIR/../php-sdk"; do
+        if [ -f "$d/composer.json" ]; then SDK_DIR="$d"; break; fi
+    done
+fi
+[ -f "$SDK_DIR/composer.json" ] || {
+    echo "Qasimha PHP SDK not found. Clone it next to this repository or set QASIMHA_PHP_SDK_DIR to its folder." >&2
+    exit 1
+}
 VERSION="$(sed -n "s/.*const MODULE = '\([^']*\)'.*/\1/p" "$MODULE_DIR/src/Version.php")"
 [ -n "$VERSION" ] || { echo "Could not read the module version." >&2; exit 1; }
 
@@ -13,8 +23,8 @@ trap 'rm -rf "$STAGE"' EXIT
 
 # Install production dependencies into a scratch copy so the developer's vendor/ (with dev tools) is untouched.
 mkdir -p "$STAGE/src/plugins/prestashop" "$STAGE/src/sdks"
-cp -R "$REPO_DIR/sdks/php" "$STAGE/src/sdks/php"
-rm -rf "$STAGE/src/sdks/php/vendor"
+mkdir "$STAGE/src/sdks/php"
+(cd "$SDK_DIR" && tar cf - --exclude=./vendor --exclude=./.git .) | (cd "$STAGE/src/sdks/php" && tar xf -)
 (cd "$MODULE_DIR" && tar cf - --exclude=./vendor --exclude=./build --exclude=./composer.lock .) | (cd "$STAGE/src/plugins/prestashop" && tar xf -)
 if command -v composer >/dev/null 2>&1; then
     (cd "$STAGE/src/plugins/prestashop" && composer install --no-dev --optimize-autoloader --no-interaction --quiet)

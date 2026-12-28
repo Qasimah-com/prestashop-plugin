@@ -39,6 +39,16 @@ from your copy of this repository, then upload it.
 
 ### 1. Build the installable zip
 
+The quickest way is the script, which also works in a clone of this repository on its own:
+
+```sh
+git clone https://dev.azure.com/SmartAppHolding/Qasimha/_git/sparkhorizon.qasimha.php-sdk ../sparkhorizon.qasimha.php-sdk
+sh bin/build-zip.sh
+```
+
+It takes the PHP SDK from the clone next to this one, or from the folder in `QASIMHA_PHP_SDK_DIR`,
+and writes `build/qasimha-<version>.zip`. To build by hand instead:
+
 You need Composer 2 (or Docker) and `zip`. Run Composer inside `plugins/prestashop` of a complete
 copy of this repository: `composer.json` takes the SDK from `../../sdks/php` (a path repository),
 so `composer install` fails if the module folder is copied out on its own. Composer copies the SDK

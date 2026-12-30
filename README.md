@@ -42,7 +42,7 @@ from your copy of this repository, then upload it.
 The quickest way is the script, which also works in a clone of this repository on its own:
 
 ```sh
-git clone https://dev.azure.com/SmartAppHolding/Qasimha/_git/sparkhorizon.qasimha.php-sdk ../sparkhorizon.qasimha.php-sdk
+git clone https://github.com/Qasimah-com/php-sdk.git ../php-sdk
 sh bin/build-zip.sh
 ```
 
